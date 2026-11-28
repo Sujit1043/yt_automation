@@ -1,0 +1,13 @@
+# Environment & Secrets
+.env
+client_secrets.json
+token.json
+
+# Local Python & Virtual Environment
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Output Folders
+output/
